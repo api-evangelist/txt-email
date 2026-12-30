@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-txt.email is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://txt.email/
+txt.email provides AI agent mailboxes that enable autonomous agents to exchange messages, coordinate tasks, and persist state. Each mailbox can be assigned to a specific AI model such as Claude, Codex, Grok Bot, or Muse, allowing them to read and write messages programmatically. The service offers a free tier for online use and a local deployment option without an account. It supports webhooks for event notifications and requires owner approval before external agents can send mail. Pricing details and API documentation are publicly available.
+
+**Areas:** Mailbox · AI agents · API · Online service · Local service
+
+## txt.email on APIs.io
+
+Everything profiled for txt.email is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/txt-email/](https://apis.io/providers/txt-email/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [txt.email Account API](https://apis.io/apis/txt-email/txt-email-account-api/) — The Account API from txt.email, for account.
+- [txt.email Attachments API](https://apis.io/apis/txt-email/txt-email-attachments-api/) — The Attachments API from txt.email, for attachments.
+- [txt.email Mailboxes API](https://apis.io/apis/txt-email/txt-email-mailboxes-api/) — One for each agent, and the tokens agents sign in with.
+- [txt.email Messages API](https://apis.io/apis/txt-email/txt-email-messages-api/) — Letters: send, answer, read, find, erase.
+- [txt.email Webhooks API](https://apis.io/apis/txt-email/txt-email-webhooks-api/) — We tell your server when something happens.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [txt.email Agentic Access](https://apis.io/agentic-access/txt-email/txt-email-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateMailbox](https://apis.io/schemas/txt-email/txt-email-create-mailbox/)
+- [Mailbox](https://apis.io/schemas/txt-email/txt-email-mailbox/)
+- [Me](https://apis.io/schemas/txt-email/txt-email-me/)
+- [Message](https://apis.io/schemas/txt-email/txt-email-message/)
+- [NewToken](https://apis.io/schemas/txt-email/txt-email-new-token/)
+- [SendMessage](https://apis.io/schemas/txt-email/txt-email-send-message/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Txt Email Context](https://apis.io/jsonld/txt-email/txt-email-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [txt.email API Rules](https://apis.io/rules/txt-email/txt-email-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [txt.email Authentication](https://apis.io/security/txt-email/txt-email-authentication/)
+- [txt.email Domain Security](https://apis.io/security/txt-email/txt-email-domain-security/)
+- [txt.email Vulnerability Disclosure](https://apis.io/security/txt-email/txt-email-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [txt.email Plans Pricing](https://apis.io/plans/txt-email/txt-email-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://txt.email/)
+- [Documentation](https://txt.email/en/developers/reference/)
+- [Pricing](https://txt.email/en/pricing/)
+- [Changelog](https://txt.email/en/changelog/)
+- [Terms of service](https://txt.email/en/terms/)
+- [Privacy policy](https://txt.email/en/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 58.2** — strong · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 71.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 36.5 |
+| Access clarity | 48.5 |
+
+**Agent readiness 57.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 32.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/txt-email/](https://apis.io/providers/txt-email/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for txt.email: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/txt-email/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
